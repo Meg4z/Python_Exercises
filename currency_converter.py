@@ -1,0 +1,5 @@
+text = input("jpy:")
+jpy = int(text)
+usd = jpy / 155.68
+usd = round(usd,2)
+print(usd)
